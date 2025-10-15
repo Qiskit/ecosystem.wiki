@@ -4,18 +4,25 @@ A user submit a submission as a GitHub issue. Currently, no automatic data valid
 
 **Add explanation about badges**
 
+ * Maybe the issue can be closed with "next steps", and the badge can be an option
+ * Maybe the badge can be used for signaling the ecosystem "status"
+
 **Fetch data from GitHub for a submission**
+
 If a GitHub repo is provided, some of the information can be fetched automatically
  * License
  * Description: from the repository About
 
 **Clean submission template**
+
  * Update urls: github pages -> qisk.it
  * Remove "IBM maintenance status"
  * Remove markdown support for text boxes
  * Remove "Alternatives"
+ * The action that updates stars, it can also update the list of topics and types. 
 
 **Support for package repositories**
+
  * [PyPI](http://pypi.org/)
  * [Crate](https://crates.io/)
  * [Visual Studio | Marketplace](https://marketplace.visualstudio.com/)
@@ -31,7 +38,12 @@ If a GitHub repo is provided, some of the information can be fetched automatical
  * Generic .git/mercurial/svn repo URL
 
 **Enrich members data**
+
  * pypi downloads
  * last update date
  * open issues
  * last release
+
+**Regularly check the membership conditions and clean the members list**
+
+Regularly, the members need to be checked. Is the license still open? Is there any recent activity or abandon? is it archived? 
