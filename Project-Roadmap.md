@@ -4,6 +4,7 @@ A user submit a submission as a GitHub issue. Currently, no automatic data valid
 
 **Add explanation about badges**
 
+ * Create the badge as part the submission PR so it can be used immediately after the merge 
  * Maybe the issue can be closed with "next steps", and the badge can be an option
  * Maybe the badge can be used for signaling the ecosystem "status"
 
