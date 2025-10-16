@@ -17,9 +17,9 @@ If a GitHub repo is provided, some of the information can be fetched automatical
 **Clean submission template**
 
  * Update urls: github pages -> qisk.it
- * Remove "IBM maintenance status"
- * Remove markdown support for text boxes
- * Remove "Alternatives"
+ * ~Remove "IBM maintenance status"~
+ * ~Remove markdown support for text boxes~
+ * ~Remove "Alternatives"~
  * The action that updates stars, it can also update the list of topics and types. 
 
 **Support for package repositories**
