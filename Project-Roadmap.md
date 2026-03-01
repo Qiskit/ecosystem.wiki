@@ -26,7 +26,7 @@ If a GitHub repo is provided, some of the information can be fetched automatical
 
  * [PyPI](http://pypi.org/)
  * [Crate](https://crates.io/)
- * [Visual Studio | Marketplace](https://marketplace.visualstudio.com/).
+ * [Visual Studio | Marketplace](https://marketplace.visualstudio.com/) (for example, https://marketplace.visualstudio.com/items?itemName=qiskit.qiskit-vscode)
  * open-vsx: See https://open-vsx.org/swagger-ui/index.html#/registry-api/getExtension
 ```
 curl -X 'GET' \
