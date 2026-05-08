@@ -34,6 +34,7 @@ curl -X 'GET' \
   -H 'accept: application/json'
 ```
  * Opam (for example, https://opam.ocaml.org/packages/qiskit/)
+ * Zenodo (for example, https://zenodo.org/records/18821930)
 
 **Support other-than-GitHub repositories**
  * [GitLab](https://about.gitlab.com/)
